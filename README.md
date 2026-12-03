@@ -57,7 +57,7 @@ The target was well hardened: dorking surfaced only documents that were intentio
 
 ---
 
-## Part 2: Enumeration and vulnerability assessment of four lab hosts
+## Part 2: Enumeration and vulnerability assessment of four lab hosts (lab only)
 
 **Goal:** fingerprint four target hosts, identify every service and version, map them to known CVEs, and recommend fixes for high-severity findings.
 
