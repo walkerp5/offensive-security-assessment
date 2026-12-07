@@ -1,14 +1,14 @@
 # Offensive Security Assessment: OSINT, Enumeration, and Social Engineering
 
-A three-part offensive security assessment: reconnaissance of a real company through a public bug-bounty program, enumeration and vulnerability assessment of four lab hosts, and a social-engineering attack chain built in an isolated lab. Each part ends with what defenders should do about it.
+A three-part offensive security assessment: reconnaissance of a real company through a public bug-bounty program, enumeration and vulnerability assessment of four lab hosts, and a social-engineering attack chain built in an isolated lab.
 
-> **Scope and ethics:** The reconnaissance in Part 1 was done through a **Bugcrowd** bug-bounty program. It combined passive OSINT with **limited active reconnaissance**, all within the program's published scope and rules of engagement: no data was accessed, modified, or deleted, and no service was disrupted. The target company is not named and no findings are disclosed here. Parts 2 and 3 were done only against lab systems we were authorized to test. This repo describes methods; it contains **no working payloads or exploit code**.
+> **Scope and ethics:** The reconnaissance in Part 1 was done through a **Bugcrowd** bug-bounty program. It combined passive OSINT with **limited active reconnaissance**, all within the program's published scope and rules of engagement: no data was accessed, modified, or deleted, and no service was disrupted. The target company is not named and no findings are disclosed here. Parts 2 and 3 were done only against lab systems. This repo describes methods; it contains **no working payloads or exploit code**.
 
 ---
 
 ## Part 1: Bug-bounty reconnaissance of a Fortune 1000 company
 
-**Goal:** map the external attack surface of a real company, assess the risk of what's exposed, and report it, staying inside the bug-bounty program's scope. Completed individually.
+**Goal:** Map the external attack surface of a real company, assess the risk of what's exposed, and report it, staying inside the bug-bounty program's scope. Completed individually.
 
 ### Method
 
